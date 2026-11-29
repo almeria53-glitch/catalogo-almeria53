@@ -103,16 +103,17 @@
     {
       "paquete": "com.almeria53.pdffacil53",
       "nombre": "PDF Facil 53",
-      "corta": "Fácil de utilizar",
+      "corta": "",
       "descripcion": "puedes firmar pdf hacer nuevos pdf",
-      "version": "1.4",
-      "codigo": 5,
+      "version": "2.0",
+      "codigo": 6,
       "apk": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/apks/com.almeria53.pdffacil53.apk",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/com.almeria53.pdffacil53/icono.png",
       "capturas": [],
-      "actualizado": "2026-11-21",
-      "tamanoMb": 25.3,
-      "categoria": "herramientas"
+      "actualizado": "2026-11-29",
+      "tamanoMb": 14.3,
+      "categoria": "herramientas",
+      "novedades": "Ahora más eficaz, mejorado"
     },
     {
       "paquete": "es.radar53",
