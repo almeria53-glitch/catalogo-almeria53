@@ -13,6 +13,7 @@ creds = service_account.Credentials.from_service_account_info(
 creds.refresh(google.auth.transport.requests.Request())
 url = f"https://fcm.googleapis.com/v1/projects/{creds.project_id}/messages:send"
 cuerpo = {"message": {"topic": "actualizaciones",
+                      "notification": {"title": "Store Almería 53", "body": "Hay una actualización disponible"},
                       "data": {"tipo": "actualizacion"},
                       "android": {"priority": "HIGH"}}}
 r = requests.post(url, headers={"Authorization": "Bearer " + creds.token}, json=cuerpo, timeout=30)
