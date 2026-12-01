@@ -220,6 +220,21 @@
       "actualizado": "2026-12-01",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/es.libreocupado/icono_1795841535413.png",
       "novedades": "incorporado año 2027"
+    },
+    {
+      "paquete": "com.almeria53.habla",
+      "nombre": "Habla",
+      "corta": "traductor.",
+      "descripcion": "Frases Comunes traducidas a tres idiomas.\nmandarme otras frases",
+      "capturas": [
+        "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/com.almeria53.habla/captura_1796163033281_0.jpg"
+      ],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/apks/com.almeria53.habla.apk",
+      "version": "1.2",
+      "codigo": 3,
+      "tamanoMb": 8.5,
+      "actualizado": "2026-12-01",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/com.almeria53.habla/icono_1796163033281.png"
     }
   ],
   "frase": "El que tenga dudas sobre el desarrollo y la funcionalidad de las app que se abstengan de usarlas y de instalar es así de sencillo. Las app tendrán errores. PERO ESTÁN DESARROLLADAS CON UNA SOLA FINALIDAD INTENTAR MEJORAR EL SISTEMA"
