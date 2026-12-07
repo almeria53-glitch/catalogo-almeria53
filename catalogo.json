@@ -201,12 +201,12 @@
       "descripcion": "comprueba cuando trabajas o descansas y tus turnos de aeropuerto. esta app no es oficial y puede tener errores",
       "capturas": [],
       "apk": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/apks/es.libreocupado.apk",
-      "version": "1.8",
-      "codigo": 9,
+      "version": "1.9",
+      "codigo": 10,
       "tamanoMb": 1.2,
-      "actualizado": "2026-12-01",
+      "actualizado": "2026-12-07",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/es.libreocupado/icono_1795841535413.png",
-      "novedades": "incorporado año 2027"
+      "novedades": "incorporado año 2027\nahora pulsas en cualquier día y te dice el turno de aeropuerto"
     },
     {
       "paquete": "com.almeria53.habla",
