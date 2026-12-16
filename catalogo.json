@@ -207,6 +207,19 @@
       "tamanoMb": 8.5,
       "actualizado": "2026-12-01",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/com.almeria53.habla/icono_1796163033281.png"
+    },
+    {
+      "paquete": "com.almeria53.gasolinera53",
+      "nombre": "Gasolinera 53",
+      "corta": "precios",
+      "descripcion": "la fuente del ministerio había dejado de dar los precios, ahora se supone que ya funciona bien",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/apks/com.almeria53.gasolinera53.apk",
+      "version": "1.1",
+      "codigo": 2,
+      "tamanoMb": 1.9,
+      "actualizado": "2026-12-16",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/catalogo-almeria53/main/imagenes/com.almeria53.gasolinera53/icono_1797449361939.png"
     }
   ],
   "frase": "El que tenga dudas sobre el desarrollo y la funcionalidad de las app que se abstengan de usarlas y de instalar es así de sencillo. Las app tendrán errores. PERO ESTÁN DESARROLLADAS CON UNA SOLA FINALIDAD INTENTAR MEJORAR EL SISTEMA"
